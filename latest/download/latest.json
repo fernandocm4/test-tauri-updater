@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "notes": "Atualização inicial",
+  "pub_date": "2025-12-04",
+  "platforms": {
+    "linux-x86_64": {
+      "signature": "",
+      "url": ""
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTVozdHhtQkJnVDNhTU03bldJNjVQcGtwcWsrL1Fqem1Nd09laGZKVmF6UExlU1huNlVqMXRybWdsalNLeUtJeGNwVVVFWHdHUkhBUmdqdURhKzhLTTZkVFhSaXZrNFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzY0ODcxODg4CWZpbGU6YWdyb2F1dC1wZHYtZGVza3RvcF8wLjEuMF94NjRfZW4tVVMubXNpCkoyeGZ4UjJkNUZkeDVvMnRETGdMK28vYS9IRW9CWGdybjhuUFNyVzN4a2hHdUF2dmtuT1poZWUyYzA2YnVxMjB6ODNWMitOLzVRTXIvUjRINHluTkNnPT0K",
+      "url": "https://github.com/fernandocm4/test-tauri-updater/releases/latest/download/agroaut-pdv-desktop_0.1.0_x64_en-US.msi"
+    },
+    "darwin-x86_64": {
+      "signature": "",
+      "url": ""
+    }
+  }
+}
